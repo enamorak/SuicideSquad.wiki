@@ -1,1 +1,1 @@
-.
+В нашем проекте докер представлен в виде файла с надпись [Dockerfile](https://github.com/enamorak/SuicideSquad/blob/main/SERV_351_SS/Dockerfile)
